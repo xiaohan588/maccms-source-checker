@@ -1,7 +1,7 @@
 {
   "name": "星辰TVBox 每日实测源（点播+直播）",
-  "notes": "检测时间 2026-12-28T07:17:05.134Z；点播 40 个实测可用接口，直播 1 个可用源。仅供学习研究，请勿商用。",
-  "updated": "2026-12-28T07:17:05.134Z",
+  "notes": "检测时间 2026-12-29T07:36:11.717Z；点播 40 个实测可用接口，直播 1 个可用源。仅供学习研究，请勿商用。",
+  "updated": "2026-12-29T07:36:11.717Z",
   "sites": [
     {
       "key": "s1",
@@ -32,18 +32,18 @@
     },
     {
       "key": "s4",
-      "name": "金鹰资源",
+      "name": "光速资源",
       "type": 1,
-      "api": "http://jyzyapi.com/api.php/provide/vod",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "s5",
-      "name": "光速资源",
+      "name": "金鹰资源",
       "type": 1,
-      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "api": "http://jyzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

@@ -1,4 +1,4 @@
-// 由 maccms-source-checker 自动生成于 2026-12-28T07:17:05.134Z
+// 由 maccms-source-checker 自动生成于 2026-12-29T07:36:11.717Z
 // 检测通过 40/59 个接口。仅用于个人学习研究。
 const CUSTOMER_SITES = {
     juliang: {
@@ -13,13 +13,13 @@ const CUSTOMER_SITES = {
         api: 'https://cj.lziapi.com/api.php/provide/vod',
         name: '量子资源',
     },
-    jyzyapi: {
-        api: 'http://jyzyapi.com/api.php/provide/vod',
-        name: '金鹰资源',
-    },
     guangsuapi: {
         api: 'https://api.guangsuapi.com/api.php/provide/vod',
         name: '光速资源',
+    },
+    jyzyapi: {
+        api: 'http://jyzyapi.com/api.php/provide/vod',
+        name: '金鹰资源',
     },
     subocaiji: {
         api: 'https://subocaiji.com/api.php/provide/vod',

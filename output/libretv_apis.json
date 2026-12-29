@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T07:17:05.134Z",
+  "updated": "2026-12-29T07:36:11.717Z",
   "count": 40,
   "apis": [
     {
@@ -15,12 +15,12 @@
       "api": "https://cj.lziapi.com/api.php/provide/vod"
     },
     {
-      "name": "金鹰资源",
-      "api": "http://jyzyapi.com/api.php/provide/vod"
-    },
-    {
       "name": "光速资源",
       "api": "https://api.guangsuapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "金鹰资源",
+      "api": "http://jyzyapi.com/api.php/provide/vod"
     },
     {
       "name": "素博资源",
